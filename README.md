@@ -34,11 +34,12 @@ Designed with simplicity and reliability in mind, the bot is built using **pytho
 ```text
 Ghasedak/
 │
+├── logs/
 ├── main.py              # Telegram bot
 ├── cron.py              # Daily poem sender
 ├── db.py                # Database operations
+├── config.py            # Bot Token and Poems
 ├── requirements.txt
-├── logs/
 └── README.md
 ```
 
@@ -120,4 +121,3 @@ This architecture avoids background threads and provides a more stable deploymen
 This project is released under the MIT License.
 
 Feel free to use, modify and improve it.
-
