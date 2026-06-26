@@ -34,7 +34,6 @@ Designed with simplicity and reliability in mind, the bot is built using **pytho
 ```text
 Ghasedak/
 │
-├── logs/
 ├── main.py              # Telegram bot
 ├── cron.py              # Daily poem sender
 ├── db.py                # Database operations
